@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>PIER 4 – Hero Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Font (serif like screenshot) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />  
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!--======navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top main-nav">
+    <div class="container nav-mobile px-4">
+
+      <a class="navbar-brand" href="#">
+        <img src="img/abhaya-logo.png" alt="">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false">
+        <span class="toggler-line"></span>
+        <span class="toggler-line"></span>
+        <span class="toggler-line"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="product-category.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="application-lab.html">Application Lab</a></li>
+          <li class="nav-item insights-dropdown">
+            <span class="nav-link insights-link">
+              <span>Insights</span>
+              <span class="chevron bi bi-chevron-down"></span>
+            </span>
+
+            <div class="custom-dropdown">
+              <a href="blog.html">Blog</a>
+              <a href="events.html">Events</a>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="career.html">Careers</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+  <!-- ================= HERO ================= -->
+  <section class="hero-slider">
+    <div id="mainSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+        <button data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+        <button data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active bg-cover" style="background-image:url('GettyImages-1481820418.webp')">
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-content">
+              <h1>Wider Range of Cosmetic Ingredients</h1>
+              <p>Explore high-quality actives, antioxidants, conditioners, emollients, emulsifiers, and moisturisers</p>
+              <a href="#" class="btn btn-outline-light">View more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item bg-cover" style="background-image:url('GettyImages-1481820418.webp')">
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-content">
+              <h1>Natural Skincare Solutions</h1>
+              <p>Pure, safe and eco-friendly cosmetic raw materials</p>
+              <a href="#" class="btn btn-outline-light">View more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item bg-cover" style="background-image:url('GettyImages-1481820418.webp')">
+          <div class="overlay"></div>
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-content">
+              <h1>Advanced Beauty Chemistry</h1>
+              <p>Formulated for performance & sustainability</p>
+              <a href="#" class="btn btn-outline-light">View more</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" data-bs-target="#mainSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" data-bs-target="#mainSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ----category section====== -->
+   <section class="category-section main__page">
+    <div class="container">
+        <div class="row g-5 g-md-4">
+
+            <div class="col-xl-3 col-6">
+                <a href="food.html" class="category-link">
+                    <div class="category-card">
+                        <div class="icon-wrapper">
+                            <div class="hover-image">
+                                <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Food">
+                            </div>
+                            <div class="icon-circle">
+                                <i class="bi bi-cup-straw"></i>
+                            </div>
+                        </div>
+                        <h6>Food & Beverage<br>Ingredients</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-xl-3 col-6 ">
+                <a href="personal-care.html" class="category-link">
+                    <div class="category-card">
+                        <div class="icon-wrapper">
+                            <div class="hover-image">
+                                 <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Food">
+                            </div>
+                            <div class="icon-circle">
+                                <i class="bi bi-flower1"></i>
+                            </div>
+                        </div>
+                        <h6>Personal Care<br>Ingredients</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-xl-3 col-6">
+                <a href="pharma.html" class="category-link">
+                    <div class="category-card">
+                        <div class="icon-wrapper">
+                            <div class="hover-image">
+                                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Pharma">
+                            </div>
+                            <div class="icon-circle">
+                                <i class="bi bi-capsule"></i>
+                            </div>
+                        </div>
+                        <h6>Pharmaceutical<br>Ingredients</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-xl-3 col-6">
+                <a href="chemicals.html" class="category-link">
+                    <div class="category-card">
+                        <div class="icon-wrapper">
+                            <div class="hover-image">
+                                <img src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Chemicals">
+                            </div>
+                            <div class="icon-circle">
+                                <i class="bi bi-hexagon"></i>
+                            </div>
+                        </div>
+                        <h6>Specialty<br>Chemicals</h6>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  
+
+  <!-- =====product section====== -->
+  <section class="product-section">
+    <div class="container text-center">
+
+      <h2 class="section-heading">Our Product</h2>
+      <p class="section-desc">
+        Being an industry-leading food ingredient supplier and distributor,
+        Novasol Ingredients offers a diverse catalogue of products.
+      </p>
+
+      <div class="slider-wrapper">
+
+        <!-- Left Arrow -->
+        <button class="product-prev slider-arrow arrow-prev">←</button>
+
+        <div class="swiper product-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" />
+                <div class="card-footer">
+                  <span>Hydrocolloids</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" />
+                <div class="card-footer">
+                  <span>Coagulating Agents</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e" />
+                <div class="card-footer">
+                  <span>Stabilizers</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e" />
+                <div class="card-footer">
+                  <span>Modified Starch</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e" />
+                <div class="card-footer">
+                  <span>Modified Starch</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e" />
+                <div class="card-footer">
+                  <span>Modified Starch</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e" />
+                <div class="card-footer">
+                  <span>Modified Starch</span>
+                  <span class="arrow">→</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Arrow -->
+        <button class="product-next slider-arrow arrow-next">→</button>
+
+      </div>
+
+      <div class="mt-5">
+        <button class="btn btn-secondary px-4">
+          View All Products
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =======usp section========== -->
+  <section class="usp-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT: TEXT -->
+        <div class="col-lg-6">
+          <h2 class="section-heading mb-4">Our USP’s</h2>
+
+          <p class="mb-4">
+            Our strength lies in combining technical expertise, global
+            partnerships, and a reliable supply chain to deliver consistent,
+            high-quality ingredient solutions.
+          </p>
+
+          <div class="usp-list">
+            <div class="usp-item">
+              <span class="usp-bullet"></span>
+              <div>
+                <h6>Quality Assurance</h6>
+                <p>Strict quality control with international compliance standards.</p>
+              </div>
+            </div>
+
+            <div class="usp-item">
+              <span class="usp-bullet"></span>
+              <div>
+                <h6>Technical Expertise</h6>
+                <p>Dedicated application and R&D support for every segment.</p>
+              </div>
+            </div>
+
+            <div class="usp-item">
+              <span class="usp-bullet"></span>
+              <div>
+                <h6>Global Partnerships</h6>
+                <p>Strong collaborations with leading global manufacturers.</p>
+              </div>
+            </div>
+
+            <div class="usp-item">
+              <span class="usp-bullet"></span>
+              <div>
+                <h6>Reliable Supply Chain</h6>
+                <p>Consistent availability with efficient logistics and delivery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: IMAGE STACK -->
+        <div class="col-lg-6 d-flex justify-content-lg-end">
+          <div class="usp-image-stack">
+            <img src="protien.png" alt="" class="usp-bg" />
+            <!-- <img src="protien.png" alt="" class="usp-foreground" /> -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====our solution====== -->
+  <section class="solutions-section">
+    <div class="container">
+
+      <!-- SECTION HEADING -->
+      <div class="text-center mb-5">
+
+        </p>
+      </div>
+
+      <!-- SOLUTION BLOCK -->
+      <div class="solutions-wrapper">
+        <div class="row align-items-center g-5">
+
+          <!-- LEFT : IMAGE GRID -->
+          <div class="col-lg-6">
+            <div class="solutions-image-grid">
+
+              <div class="solution-img tall">
+                <img src="04-Sugar-Management.webp" alt="Dairy Products">
+                <span>Dairy Products</span>
+              </div>
+
+              <div class="solution-img">
+                <img src="04-Sugar-Management.webp" alt="Beverages">
+                <span>Beverages</span>
+              </div>
+
+              <div class="solution-img">
+                <img src="04-Sugar-Management.webp" alt="Ice Cream">
+                <span>Ice Cream</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- RIGHT : CONTENT -->
+          <div class="col-lg-6">
+            <div class="solutions-content">
+              <h3 class="section-heading">KREAMAZE®</h3>
+              <h2>Stabilizer and Emulsifier System</h2>
+              <p class="text-dark">
+                Novasol Ingredients brings to you the complete range of ice-cream,
+                dairy, and beverage stabilizers and emulsifiers from KreaMaze®.
+                These ingredients are guaranteed to take your products to the next
+                level of quality and palatability.
+              </p>
+
+              <a href="#" class="btn btn-secondary">
+                Read More
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =======Rewards======= -->
+  <section class="recognition-section">
+    <div class="container text-center">
+      <h2 class="section-heading">Rewards and Recognition</h2>
+    </div>
+
+    <div class="recognition-bg">
+      <div class="container position-relative">
+
+        <div class="swiper recognition-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="award-card">
+                <img
+                  src="https://www.dkshdiscover.com/medias/asia-ecommerce-awards-2023-gold-Best-eCommerce-Solution.webp?context=bWFzdGVyfGltYWdlc3w3MjA3OHxpbWFnZS93ZWJwfGFETmpMMmcxTlM4eE1EazJOVFEyT1RjeU5EY3dNaTloYzJsaExXVmpiMjF0WlhKalpTMWhkMkZ5WkhNdE1qQXlNeTFuYjJ4a1gwSmxjM1FnWlVOdmJXMWxjbU5sSUZOdmJIVjBhVzl1TG5kbFluQXwzZDA3OWIxNDhkZmQ5YzU1ZTBiZWVhYmE5M2QzYWQyY2FkMTRmNTc4MGIzYjBkZjRkNGQwYWY0ODk2ZWYyNGFh" />
+                <p>Ecovadis Gold</p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="award-card">
+                <img
+                  src="https://www.dkshdiscover.com/medias/asia-ecommerce-awards-2023-gold-Best-eCommerce-Solution.webp?context=bWFzdGVyfGltYWdlc3w3MjA3OHxpbWFnZS93ZWJwfGFETmpMMmcxTlM4eE1EazJOVFEyT1RjeU5EY3dNaTloYzJsaExXVmpiMjF0WlhKalpTMWhkMkZ5WkhNdE1qQXlNeTFuYjJ4a1gwSmxjM1FnWlVOdmJXMWxjbU5sSUZOdmJIVjBhVzl1TG5kbFluQXwzZDA3OWIxNDhkZmQ5YzU1ZTBiZWVhYmE5M2QzYWQyY2FkMTRmNTc4MGIzYjBkZjRkNGQwYWY0ODk2ZWYyNGFh" />
+                <p>Beauty Awards</p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="award-card">
+                <img
+                  src="https://www.dkshdiscover.com/medias/asia-ecommerce-awards-2023-gold-Best-eCommerce-Solution.webp?context=bWFzdGVyfGltYWdlc3w3MjA3OHxpbWFnZS93ZWJwfGFETmpMMmcxTlM4eE1EazJOVFEyT1RjeU5EY3dNaTloYzJsaExXVmpiMjF0WlhKalpTMWhkMkZ5WkhNdE1qQXlNeTFuYjJ4a1gwSmxjM1FnWlVOdmJXMWxjbU5sSUZOdmJIVjBhVzl1TG5kbFluQXwzZDA3OWIxNDhkZmQ5YzU1ZTBiZWVhYmE5M2QzYWQyY2FkMTRmNTc4MGIzYjBkZjRkNGQwYWY0ODk2ZWYyNGFh" />
+                <p>Asia Awards 2022</p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="award-card">
+                <img
+                  src="https://www.dkshdiscover.com/medias/asia-ecommerce-awards-2023-gold-Best-eCommerce-Solution.webp?context=bWFzdGVyfGltYWdlc3w3MjA3OHxpbWFnZS93ZWJwfGFETmpMMmcxTlM4eE1EazJOVFEyT1RjeU5EY3dNaTloYzJsaExXVmpiMjF0WlhKalpTMWhkMkZ5WkhNdE1qQXlNeTFuYjJ4a1gwSmxjM1FnWlVOdmJXMWxjbU5sSUZOdmJIVjBhVzl1TG5kbFluQXwzZDA3OWIxNDhkZmQ5YzU1ZTBiZWVhYmE5M2QzYWQyY2FkMTRmNTc4MGIzYjBkZjRkNGQwYWY0ODk2ZWYyNGFh" />
+                <p>Asia Awards 2025</p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="award-card">
+                <img
+                  src="https://www.dkshdiscover.com/medias/asia-ecommerce-awards-2023-gold-Best-eCommerce-Solution.webp?context=bWFzdGVyfGltYWdlc3w3MjA3OHxpbWFnZS93ZWJwfGFETmpMMmcxTlM4eE1EazJOVFEyT1RjeU5EY3dNaTloYzJsaExXVmpiMjF0WlhKalpTMWhkMkZ5WkhNdE1qQXlNeTFuYjJ4a1gwSmxjM1FnWlVOdmJXMWxjbU5sSUZOdmJIVjBhVzl1TG5kbFluQXwzZDA3OWIxNDhkZmQ5YzU1ZTBiZWVhYmE5M2QzYWQyY2FkMTRmNTc4MGIzYjBkZjRkNGQwYWY0ODk2ZWYyNGFh" />
+                <p>Industry Award</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========our partners -->
+  <section class="partners-section">
+    <div class="container">
+
+      <div class="mb-4 text-center text-lg-start">
+        <h2 class="section-heading">Our Partners</h2>
+        <p class="col-lg-8 mx-auto mx-lg-0">
+          As a widely trusted ingredient distributor, we work with global
+          partners to source best-in-class ingredients that support
+          sustainability and excellence.
+        </p>
+      </div>
+
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-4 align-items-center">
+
+        <div class="col text-center">
+          <img src="sms.webp" class="partner-logo" alt="Sethness" />
+        </div>
+
+        <div class="col text-center">
+          <img src="sms.webp" class="partner-logo" alt="SMS" />
+        </div>
+
+        <div class="col text-center">
+          <img src="symrise.webp" class="partner-logo" alt="Symrise" />
+        </div>
+
+        <div class="col text-center">
+          <img src="sms.webp" class="partner-logo" alt="Roquette" />
+        </div>
+
+        <div class="col text-center">
+          <img src="sms.webp" class="partner-logo" alt="Roquette" />
+        </div>
+
+        <!-- repeat for all logos -->
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== application labs -->
+  <section class="app-lab-section py-5">
+      <div class="container">
+
+          <div class="app-lab-header mb-5">
+              <h2 class="section-heading">Centre Of Innovation And Research Excellence</h2>
+              <p>
+                  Gujarat Food Web is our centre of food ingredient research and development.
+                  Equipped with talented food scientists and state-of-the-art machinery,
+                  Gujarat Food Web is the epitome of food and beverage innovation.
+              </p>
+          </div>
+
+          <div class="app-lab-grid">
+              <div class="app-lab-item large">
+                  <img src="img/lab-1.png" alt="">
+              </div>
+
+              <div class="app-lab-item top-middle">
+                  <img src="img/lab-2.png" alt="">
+              </div>
+
+              <div class="app-lab-item top-right">
+                  <img src="img/lab-3.png" alt="">
+              </div>
+
+              <div class="app-lab-item bottom-wide">
+                  <img src="img/lab-1.png" alt="">
+              </div>
+          </div>
+
+      </div>
+  </section>
+  <!-- =========testimonial -->
+  <section class="testimonials-section">
+    <div class="container text-center">
+
+      <h2 class="section-heading">What Our Clients Say</h2>
+      <p class="mb-5">
+        Trusted by global partners for quality, consistency and innovation.
+      </p>
+
+      <div class="position-relative">
+
+        <div class="swiper testimonials-swiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+
+                <div class="testimonial-avatar">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohit Sharma">
+                </div>
+
+                <p>
+                  “Novasol has transformed our product development with
+                  consistent quality and exceptional service.”
+                </p>
+
+                <h6>Rohit Sharma</h6>
+                <span>Food Manufacturer</span>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+
+                <div class="testimonial-avatar">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohit Sharma">
+                </div>
+
+                <p>
+                  “Novasol has transformed our product development with
+                  consistent quality and exceptional service.”
+                </p>
+
+                <h6>Rohit Sharma</h6>
+                <span>Food Manufacturer</span>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+
+                <div class="testimonial-avatar">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohit Sharma">
+                </div>
+
+                <p>
+                  “Novasol has transformed our product development with
+                  consistent quality and exceptional service.”
+                </p>
+
+                <h6>Rohit Sharma</h6>
+                <span>Food Manufacturer</span>
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+
+                <div class="testimonial-avatar">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohit Sharma">
+                </div>
+
+                <p>
+                  “Novasol has transformed our product development with
+                  consistent quality and exceptional service.”
+                </p>
+
+                <h6>Rohit Sharma</h6>
+                <span>Food Manufacturer</span>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+
+                <div class="testimonial-avatar">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohit Sharma">
+                </div>
+
+                <p>
+                  “Novasol has transformed our product development with
+                  consistent quality and exceptional service.”
+                </p>
+
+                <h6>Rohit Sharma</h6>
+                <span>Food Manufacturer</span>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- arrows -->
+        <button class="testimonial-prev slider-arrow">←</button>
+        <button class="testimonial-next slider-arrow">→</button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======blogs -->
+  <section class="blogs-section">
+    <div class="container">
+
+      <div class="mb-4 text-center text-lg-start">
+        <h2 class="section-heading">Latest Insights</h2>
+        <p class="blogs-desc mx-auto mx-lg-0">
+          Stay updated with the latest developments, trends, and innovations in the food ingredient industry.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+
+        <!-- Featured -->
+        <div class="col-lg-7">
+          <a href="#" class="blog-card featured-blog d-block h-100">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" class="w-100 h-100" alt="">
+            <div class="blog-overlay">
+              <!-- <span class="badge">Event</span> -->
+              <h3>Join us<br>25–27 Sept, 2024</h3>
+              <p class="text-white">Bangalore International Exhibition Centre (BIEC), Bengaluru</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Side blogs -->
+        <div class="col-lg-5 d-flex flex-column gap-4">
+
+          <a href="#" class="blog-card side-blog">
+            <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="">
+            <div>
+              <small class="text-muted">Blog · September 23, 2024</small>
+              <h5 class="mb-0">Join Novasol Ingredients at Fi India</h5>
+            </div>
+          </a>
+
+          <a href="#" class="blog-card side-blog">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="">
+            <div>
+              <small class="text-muted">Blog · January 10, 2023</small>
+              <h5 class="mb-0">Functional Benefits of Hydrocolloids</h5>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------contact -->
+    <section class="contact-page">
+        <!-- LEFT -->
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2 class="section-heading">Contact Information :</h2>
+                    <div class="info-item pb-3"><i class="bi bi-telephone"></i> +91 90685 39669</div>
+                    <div class="info-item pb-3"><i class="bi bi-envelope"></i> info@abhayainternational.com</div>
+                    <div class="info-item pb-3"><i class="bi bi-calendar3"></i>Monday to Saturday - 10:00 AM - 06:00 PM</div>
+
+                    <h2 class="section-heading">Our Offices :</h2>
+
+                    <div class="office-cards">
+                        <div class="office-card active">
+                            <img src="https://images.unsplash.com/photo-1581888227599-779811939961">
+                            <div class="office-title">New Delhi, India</div>
+                            <div class="office-info">
+                                <strong> 2nd Floor, S2.</strong><br>
+                                Pocket-S, Okhla Phase 2.,<br>
+                                New Delhi, Delhi-110020<br>
+                            </div>
+                        </div>
+
+                        <div class="office-card">
+                            <img src="https://images.unsplash.com/photo-1581888227599-779811939961">
+                            <div class="office-title">Shakurpur, Delhi</div>
+                            <div class="office-info">
+                                <strong>Shakurpur, Delhi</strong><br> 
+                                Unit No. 215, 2nd Floor, PP Trade Centre,<br> Netaji Subhash Place,<br> Shakurpur, Delhi, 110034
+                            </div>
+                        </div>
+
+                        <div class="office-card">
+                            <img src="https://images.unsplash.com/photo-1581888227599-779811939961">
+                            <div class="office-title">Hyderabad, Telangana</div>
+                            <div class="office-info">
+                                <strong>Hyderabad, Telangana</strong><br>
+                                1-8-303/15, Hatch Sation, PG Road, <br> Sindhi Colony, Begumpet,<br> Hyderabad, Telangana 500003
+                            </div>
+                        </div>
+
+                        <div class="office-card">
+                            <img src="https://images.unsplash.com/photo-1581888227599-779811939961">
+                            <div class="office-title">Mumbai, India</div>
+                            <div class="office-info">
+                                <strong>Mumbai, India</strong><br>
+                                1286/9, Gala No. 10 Umiya Comm,<br> Compound Building-D, kalher, <br> bhiwandi, Thane- 421302
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 contact-section">
+                    <!-- RIGHT -->
+                    <div class="contact-form">
+                        <h2 class="mb-5 section-heading">Let’s Connect </h2>
+
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group"><label>Your Name*</label><input required></div>
+                                <div class="form-group"><label>Company Name*</label><input required></div>
+                                <div class="form-group"><label>Email Address*</label><input type="email" required></div>
+                                <div class="form-group"><label>Contact No.*</label><input required></div>
+                                <div class="form-group"><label>Industry*</label><select>
+                                        <option></option>
+                                    </select></div>
+                                <div class="form-group"><label>Business Type*</label><select>
+                                        <option></option>
+                                    </select></div>
+                                <div class="form-group"><label>Country*</label><select>
+                                        <option></option>
+                                    </select></div>
+                                <div class="form-group"><label>Location*</label><input></div>
+                                <div class="form-group full"><label>Message</label><textarea></textarea></div>
+                            </div>
+                            <button class="btn btn-secondary mt-3">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="main-footer text-white">
+    <div class="container">
+
+      <div class="row align-items-center footer-top pt-5">
+        <div class="col-12 col-md-8">
+          <h3 class="mb-0 footer-heading">
+            Get the latest insights, market trends and more.
+          </h3>
+        </div>
+
+        <div class="col-12 col-md-4 text-md-end mt-3 mt-md-0">
+          <a href="#" class="btn btn-light footer-btn px-4 py-2">
+            Subscribe Now!
+          </a>
+        </div>
+      </div>
+
+      <hr class="border-light opacity-100">
+
+      <div class="row gy-4 pt-4">
+
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Products</a></li>
+            <li><a href="#" class="footer-link">Principal</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Application Lab</a></li>
+          </ul>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-title">Useful Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">CSR Policy</a></li>
+            <li><a href="#" class="footer-link">Disclaimer</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Insights -->
+        <div class="col-12 col-lg-3">
+          <h5 class="footer-title">Insights</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">New Products</a></li>
+            <li><a href="#" class="footer-link">Market Trends</a></li>
+            <li><a href="#" class="footer-link">Media Centre</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-12 col-lg-3 text-white">
+          <h5 class="footer-title">Reach out to us</h5>
+         <address class="footer-address mb-0">
+            <i class="bi bi-geo-alt"></i> 3rd Floor, Gd Building, C-55, A Block Rd, near Shri Ram Chowk, Ghatwasan, Kamla Nagar, Agra, Uttar Pradesh 282005<br>
+            <i class="bi bi-telephone"></i> +91 90685 39669<br>
+            <i class="bi bi-envelope"></i> info@abhayainternational.com
+          </address>
+
+        </div>
+
+
+      </div>
+
+      <hr class="border-light opacity-100">
+
+      <!-- Bottom -->
+      <div
+        class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-white text-center text-md-start">
+
+        <p class="mb-0 text-white small">Copyright © 2026 Abhaya. All rights reserved.</p>
+
+        <div class="d-flex align-items-center justify-content-center gap-2 py-2">
+          <span class="small text-white">Follow us:</span>
+          <a href="https://www.linkedin.com/company/abhaya-international-llp/" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.instagram.com/abhayainternational" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100092588282020" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+        </div>
+
+      </div>
+
+
+    </div>
+  </footer>
+
+  <!-- Floating Contact Button -->
+<div class="contact-float" data-bs-toggle="modal" data-bs-target="#contactModal">
+  Contact Us
+</div>
+
+  <div class="modal fade" id="contactModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Contact Us</h5>
+          <button type="button" class="btn-close modal-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <form class="row g-3">
+
+            <div class="col-md-6">
+              <label class="form-label">First Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your first name">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Last Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your last name">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Your work email address <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Phone <span class="text-danger">*</span></label>
+              <div class="input-group">
+                <select class="form-select" style="max-width:90px;">
+                  <option>+1</option>
+                  <option>+91</option>
+                  <option>+44</option>
+                </select>
+                <input type="tel" class="form-control" placeholder="000 000 0000">
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Business Line <span class="text-danger">*</span></label>
+              <select class="form-select">
+                <option selected>Please select</option>
+                <option>Food</option>
+                <option>Beverages</option>
+                <option>Dairy</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Company <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" placeholder="Enter your company name">
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Market / Location <span class="text-danger">*</span></label>
+              <select class="form-select">
+                <option selected>Please select</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>Europe</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Your message <span class="text-danger">*</span></label>
+              <textarea class="form-control" rows="4" placeholder="Write your comments"></textarea>
+            </div>
+
+            <div class="col-12 d-flex gap-3 mt-3">
+              <button type="reset" class="btn btn-outline-danger px-4">Reset</button>
+              <button type="submit" class="btn btn-secondary px-4" style="border-radius:5px;">Submit</button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <!-- Product Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script>
+    window.addEventListener("scroll", function () {
+      const nav = document.querySelector(".main-nav");
+      nav.classList.toggle("stuck", window.scrollY > 10);
+    });
+  </script>
+  <script>
+    var swiper = new Swiper(".product-swiper", {
+      slidesPerView: 4,
+      spaceBetween: 24,
+      loop: true,
+      speed: 900,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false
+      },
+      navigation: {
+        nextEl: ".product-next",
+        prevEl: ".product-prev"
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1.2
+        },
+        576: {
+          slidesPerView: 2
+        },
+        992: {
+          slidesPerView: 4
+        }
+      }
+    });
+
+
+  </script>
+  <!-- Rewards & Recognition Swiper -->
+  <script>
+    var swiper = new Swiper(".recognition-swiper", {
+      slidesPerView: 4,
+      spaceBetween: 24,
+      loop: true,
+      speed: 800,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1.4
+        },
+        576: {
+          slidesPerView: 2.2
+        },
+        992: {
+          slidesPerView: 4
+        }
+      }
+    });
+
+  </script>
+  <!--testimonials-->
+  <script>
+    var swiper = new Swiper(".testimonials-swiper", {
+      slidesPerView: 3,
+      spaceBetween: 24,
+      loop: true,
+      speed: 800,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false
+      },
+      navigation: {
+        nextEl: ".testimonial-next",
+        prevEl: ".testimonial-prev"
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1
+        },
+        768: {
+          slidesPerView: 2
+        },
+        992: {
+          slidesPerView: 3
+        }
+      }
+    });
+
+  </script>
+
+  <script>
+    const cards = document.querySelectorAll('.office-card')
+    const container = document.querySelector('.office-cards')
+    const firstCard = cards[0]
+
+    cards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        cards.forEach(c => c.classList.remove('active'))
+        card.classList.add('active')
+      })
+    })
+
+    container.addEventListener('mouseleave', () => {
+      cards.forEach(c => c.classList.remove('active'))
+      firstCard.classList.add('active')
+    })
+  </script>
+
+  <script>
+    const btn = document.getElementById("contactBtn");
+    const panel = document.getElementById("contactPanel");
+    const close = document.getElementById("closeContact");
+
+    btn.onclick = () => panel.classList.add("active");
+    close.onclick = () => panel.classList.remove("active");
+  </script>
+
+
+</body>
+
+</html>
